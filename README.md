@@ -2,7 +2,7 @@
 
 <img align='right' src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExemZvNGZmMmhld3FpZ3VhMzg0OHc4MDIycWNvYmw2Nm95cTkxc2IzcyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/f6hnhHkks8bk4jwjh3/giphy.gif" width="170">
 
-- 🎓 Estudante de **Análise e Desenvolvimento de Sistemas** (3º Semestre)
+- 🎓 Estudante de **Análise e Desenvolvimento de Sistemas** (5º Semestre)
 - 🔭 Estou à procura do meu primeiro estágio na área da tecnologia (Estágio em TI)
 - 💻 Desenvolvedor Fullstack focado em **React**, **Node** e **Pyhton**
 - 🧠 Aprimorando meus conhecimentos em React e TypeScript.
@@ -22,3 +22,4 @@
 
 ## 💼 Projeto em destaque
 🔹 **SIG Sports** Sistema de gestão para escola de futebol, desenvolvido com React.js e Tailwind CSS como projeto integrador final.
+🔹 **PROCAPE** 4 Sistemas para o bom funcionamento do hospital, desenvolvido com Python, JavaScript e Bootstrap.
