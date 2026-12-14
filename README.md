@@ -21,5 +21,6 @@
 ![](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
 ## 💼 Projeto em destaque
-🔹 **SIG Sports** Sistema de gestão para escola de futebol, desenvolvido com React.js e Tailwind CSS como projeto integrador final.
-🔹 **PROCAPE** 4 Sistemas para o bom funcionamento do hospital, desenvolvido com Python, JavaScript e Bootstrap.
+🔹 **SIG Sports** Sistema de gestão para escola de futebol, desenvolvido com React.js e Tailwind CSS como projeto integrador final. 🔹
+🔹 **PROCAPE** 4 Sistemas para o bom funcionamento do hospital, desenvolvido com Python, JavaScript e Bootstrap. 🔹
+🔹 **Antony Cell** Sistema de gestão para assistência técnica de celulares, com controle de estoque, clientes, vendas, despesas e garantias, desenvolvido com Node.js, Express.js, PostgreSQL e Prisma ORM. 🔹
